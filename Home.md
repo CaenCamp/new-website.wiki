@@ -4,3 +4,7 @@ Vous avez trouver une solution à un problème rencontré lors de votre particip
 
 ## Docker
 * [[Associer un utilisateur à celui d'un container Docker|bind-user-on-docker-container]]
+
+## Divers
+* [Faire un screencap sous Linux](https://github.com/CaenCamp/new-website/wiki/Faire-des-screencap-avec-Linux)
+
