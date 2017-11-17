@@ -6,5 +6,5 @@ Vous avez trouver une solution à un problème rencontré lors de votre particip
 * [[Associer un utilisateur à celui d'un container Docker|Utiliser-l'utilisateur-courant-dans-un-container-Docker]]
 
 ## Divers
-* [Faire un screencap sous Linux](https://github.com/CaenCamp/new-website/wiki/Faire-des-screencap-avec-Linux)
+* [Faire un screencap sous Linux](https://github.com/CaenCamp/new-website/wiki/Faire-une-copie-d'%C3%A9cran-en-video)
 
